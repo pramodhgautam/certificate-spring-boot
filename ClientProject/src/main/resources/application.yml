@@ -1,0 +1,21 @@
+server:
+  port: 8442
+client:
+  ssl:
+#    key-store: classpath:client.p12
+#    key-store-password: password
+#    key-store-type: PKCS12
+    trust-store: classpath:certs/client-truststore.p12
+    trust-store-password: changeit
+#    trust-store-type: PKCS12
+bank:
+  api:
+    url: https://localhost:8443/api/v1/connect
+    username: bankuser
+    password: bankpass
+
+spring:
+  security:
+    user:
+      name: clientuser
+      password: clientpass
